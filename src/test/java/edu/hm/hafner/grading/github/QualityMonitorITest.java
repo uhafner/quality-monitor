@@ -279,10 +279,10 @@ class QualityMonitorITest extends ResourceTest {
                         "=> PMD: 41 warnings (normal: 41) [Whole Project]",
                         "-> SpotBugs (spotbugs): 1 bug (low: 1) [Whole Project]",
                         "=> SpotBugs: 1 bug (low: 1) [Whole Project]",
-                        "=> Cyclomatic Complexity: 355 (total) [Whole Project]",
-                        "=> Cognitive Complexity: 172 (total) [Whole Project]",
-                        "=> Non Commenting Source Statements: 1200 (total) [Whole Project]",
-                        "=> N-Path Complexity: 432 (total) [Whole Project]")
+                        "=> Cyclomatic Complexity: 355 · ↓1 · ↑8 [Whole Project]",
+                        "=> Cognitive Complexity: 172 · ↓0 · ↑11 [Whole Project]",
+                        "=> Non Commenting Source Statements: 1200 · ↓1 · ↑163 [Whole Project]",
+                        "=> NPATH Complexity: 432 · ↓1 · ↑30 [Whole Project]")
                 .contains("Environment variable 'QUALITY_GATES' not found or empty", "No quality gates to evaluate")
                 .contains(
                         "loc=0",
