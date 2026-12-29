@@ -343,8 +343,8 @@ public class QualityMonitor extends AutoGradingRunner {
      */
     private String createMetricsBasedTitle(
             final AggregatedScore score, final Conclusion conclusion, final FilteredLog log) {
-        var titleMetric =
-                StringUtils.defaultIfBlank(StringUtils.lowerCase(getEnv("TITLE_METRIC")), DEFAULT_TITLE_METRIC);
+        var titleMetric = StringUtils.defaultIfBlank(
+                StringUtils.lowerCase(getEnv("TITLE_METRIC"), Locale.ENGLISH), DEFAULT_TITLE_METRIC);
 
         if (NO_TITLE.equals(titleMetric)) {
             return createDefaultTitle(conclusion, log);
