@@ -37,7 +37,7 @@ jobs:
         env:
           DOCKER_IO_USERNAME: ${{ secrets.DOCKER_IO_USERNAME }}
           DOCKER_IO_PASSWORD: ${{ secrets.DOCKER_IO_PASSWORD }}
-        run: ./mvnw -ntp clean install -Pci
+        run: ./mvnw -ntp clean install
       - name: Build and deploy to GHCR
         run: | 
           ./mvnw -ntp clean compile jib:build \
