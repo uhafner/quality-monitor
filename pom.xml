@@ -34,7 +34,7 @@
     <java.version>25</java.version>
 
     <autograding-model.version>18.1.0</autograding-model.version>
-    <github-api.version>1.330</github-api.version>
+    <github-api.version>1.331</github-api.version>
     <testcontainers.version>2.0.5</testcontainers.version>
 
     <jib-maven-plugin.version>3.5.4</jib-maven-plugin.version>
